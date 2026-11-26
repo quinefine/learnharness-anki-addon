@@ -1,0 +1,12 @@
+{
+  "apiVersion": 1,
+  "id": "anki-export",
+  "name": "Anki Export",
+  "version": "1.0.0",
+  "minAppVersion": "0.7.0",
+  "description": "Export LearnHarness lesson questions, practice problems, and knowledge graph nodes to desktop Anki via AnkiConnect with interactive cards, KaTeX math, syntax-highlighted code, and configurable auto-save.",
+  "author": "quinefine",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}

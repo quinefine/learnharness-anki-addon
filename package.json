@@ -1,0 +1,53 @@
+{
+  "name": "learnharness-anki",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "katex-css": "node scripts/build-anki-katex-css.mjs",
+    "build": "npm run katex-css && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "install:local": "npm run build && node scripts/install-plugin-local.mjs"
+  },
+  "dependencies": {
+    "@shikijs/core": "^3.23.0",
+    "@shikijs/engine-javascript": "^3.23.0",
+    "@shikijs/langs": "^3.23.0",
+    "@shikijs/themes": "^3.23.0",
+    "@streamdown/cjk": "^1.0.3",
+    "@streamdown/math": "^1.0.2",
+    "hast-util-to-html": "^9.0.5",
+    "katex": "0.18.2",
+    "mdast-util-from-markdown": "2.0.3",
+    "mdast-util-math": "3.0.0",
+    "micromark-extension-math": "3.1.0",
+    "rehype-harden": "^1.1.8",
+    "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
+    "remark-breaks": "^4.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.1.0",
+    "zod": "^4.4.3"
+  },
+  "overrides": {
+    "katex": "$katex"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "1.5.2",
+    "@earendil-works/pi-ai": "1.5.2",
+    "@types/hast": "^3.0.4",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "learnharness-plugin-api": "file:.sdk",
+    "linkedom": "^0.18.13",
+    "tsx": "^4.23.12",
+    "typebox": "^1.3.27",
+    "typescript": "^5.9.3"
+  }
+}
